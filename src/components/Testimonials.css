@@ -1,0 +1,146 @@
+/* Container */
+.hw-container {
+  width: 100%;
+  background: #f5f7fb;
+  padding: 60px 0;
+  font-family: Inter, sans-serif;
+  text-align: center;
+}
+.hw-header {
+  max-width: 1300px;
+  margin: 0 auto;
+  margin-bottom: 40px;
+  text-align: left;
+  padding-left: 55px; /* adjust to align perfectly */
+}
+
+/* Title */
+.hw-title {
+  width: 100%;
+  font-size: 42px;
+  font-weight: 700;
+  color: #0c1b33;
+  margin-bottom: 10px;
+}
+
+.hw-subtitle {
+  font-size: 18px;
+  color: #3c4a66;
+  margin-bottom: 50px;
+}
+
+/* Row Layout — Perfect Horizontal Four Cards */
+.hw-row {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  max-width: 1300px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+/* Card Structure */
+.hw-card {
+  background: #fff;
+  width: 280px;
+  min-height: 500px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08);
+  border: 2px solid transparent;
+  transition: all 0.25s ease;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Hover effect */
+.hw-card:hover {
+  border-color: #2a7cf8;
+  transform: scale(1.03);
+}
+
+/* Top section */
+.hw-top {
+  padding-top: 25px;
+}
+
+.hw-number {
+  font-size: 60px;
+  font-weight: 700;
+  color: #2a7cf8;
+}
+
+.hw-line {
+  width: 60%;
+  height: 2px;
+  background: #e4e9f2;
+  margin: 15px auto 0;
+}
+
+/* Body text */
+.hw-body {
+  padding: 20px;
+}
+
+.hw-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #0c1b33;
+  margin-bottom: 12px;
+}
+
+.hw-card-desc {
+  font-size: 15px;
+  color: #5a6476;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* Image */
+.hw-img {
+  width: 90%;
+  border-radius: 12px;
+  margin-top: auto;
+}
+
+/* CTA button */
+.hw-cta {
+  margin-top: 40px;
+}
+
+.btn-primary {
+  cursor: pointer;
+  margin-top: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  background: #b3fc6a;
+  color: black;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+  width: 100%;
+  max-width: 280px;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+.hw-btn {
+  background: #2a7cf8;
+  color: #fff;
+  padding: 15px 35px;
+  font-size: 18px;
+  border-radius: 40px;
+  cursor: pointer;
+  border: none;
+  transition: 0.25s;
+}
+
+.hw-btn:hover {
+  background: #1c5fd1;
+}

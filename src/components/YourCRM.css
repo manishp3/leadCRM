@@ -1,0 +1,20 @@
+.btn-crm {
+    /* margin-top: 30px; */
+    cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  background: #b3fc6a;
+  color: black;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(37, 99, 235, 0.25);
+  width: 100%;
+  max-width: 280px;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
